@@ -22,7 +22,7 @@ sudo dmidecode
 
 **Captura 1 – Informació del sistema amb dmidecode**
 
-![Captura 1 – Informació del sistema amb dmidecode](/Tasca07/Tasca07/img/captura1.png)
+![Captura 1 – Informació del sistema amb dmidecode](/Monitorització%20servidors%20Linux/Tasca07/img/captura1.png)
 
 ### lshw
 
@@ -34,7 +34,7 @@ sudo lshw
 
 **Captura 2 – Informació del maquinari amb lshw**
 
-![**Captura 2 – Informació del maquinari amb lshw**](/Tasca07/Tasca07/img/captura2.png)
+![**Captura 2 – Informació del maquinari amb lshw**](/Monitorització%20servidors%20Linux/Tasca07/img/captura2.png)
 
 ### lscpu
 
@@ -46,7 +46,7 @@ lscpu
 
 **Captura 3 – Informació del processador amb lscpu**
 
-![**Captura 3 – Informació del processador amb lscpu**](/Tasca07/Tasca07/img/captura3.png)
+![**Captura 3 – Informació del processador amb lscpu**](/Monitorització%20servidors%20Linux/Tasca07/img/captura3.png)
 
 ---
 
@@ -62,7 +62,7 @@ top
 
 **Captura 4 – Monitoratge amb top**
 
-![**Captura 4 – Monitoratge amb top**](/Tasca07/Tasca07/img/captura4.png)
+![**Captura 4 – Monitoratge amb top**](/Monitorització%20servidors%20Linux/Tasca07/img/captura4.png)
 
 ### htop
 
@@ -74,7 +74,7 @@ htop
 
 **Captura 5 – Monitoratge amb htop**
 
-![**Captura 5 – Monitoratge amb htop**](/Tasca07/Tasca07/img/captura5.png)
+![**Captura 5 – Monitoratge amb htop**](/Monitorització%20servidors%20Linux/Tasca07/img/captura5.png)
 
 ### free -h i vmstat
 
@@ -90,7 +90,7 @@ vmstat
 
 **Captura 6 – Resultats de free -h i vmstat**
 
-![**Captura 6 – Resultats de free -h i vmstat**](/Tasca07/Tasca07/img/captura6.png)
+![**Captura 6 – Resultats de free -h i vmstat**](/Monitorització%20servidors%20Linux/Tasca07/img/captura6.png)
 
 ### btop
 
@@ -102,7 +102,7 @@ btop
 
 **Captura 7 – Monitoratge amb btop**
 
-![**Captura 7 – Monitoratge amb btop**](/Tasca07/Tasca07/img/captura7.png)
+![**Captura 7 – Monitoratge amb btop**](/Monitorització%20servidors%20Linux/Tasca07/img/captura7.png)
 
 ---
 
@@ -118,7 +118,7 @@ ip addr
 
 **Captura 8 – Configuració de xarxa amb ip addr**
 
-![**Captura 8 – Configuració de xarxa amb ip addr**](/Tasca07/Tasca07/img/captura8.png)
+![**Captura 8 – Configuració de xarxa amb ip addr**](/Monitorització%20servidors%20Linux/Tasca07/img/captura8.png)
 
 ### ss
 
@@ -130,7 +130,7 @@ ss
 
 **Captura 9 – Sockets i connexions actives**
 
-![**Captura 9 – Sockets i connexions actives**](/Tasca07/Tasca07/img/captura9.png)
+![**Captura 9 – Sockets i connexions actives**](/Monitorització%20servidors%20Linux/Tasca07/img/captura9.png)
 
 ---
 
@@ -154,7 +154,7 @@ sudo du -sh /var/log
 
 **Captura 10 – Espai del disc i directori /var/log**
 
-![**Captura 10 – Espai del disc i directori /var/log**](/Tasca07/Tasca07/img/captura10.png)
+![**Captura 10 – Espai del disc i directori /var/log**](/Monitorització%20servidors%20Linux/Tasca07/img/captura10.png)
 
 ### ncdu
 
@@ -166,7 +166,7 @@ ncdu /
 
 **Captura 11 – Anàlisi de l'espai amb ncdu**
 
-![**Captura 11 – Anàlisi de l'espai amb ncdu**](/Tasca07/Tasca07/img/captura11.png)
+![**Captura 11 – Anàlisi de l'espai amb ncdu**](/Monitorització%20servidors%20Linux/Tasca07/img/captura11.png)
 
 ## 2.2. Diagnòstic de rendiment d'I/O
 
@@ -180,7 +180,7 @@ iostat -xz 1
 
 **Captura 12 – Monitoratge del rendiment amb iostat**
 
-![**Captura 12 – Monitoratge del rendiment amb iostat**](/Tasca07/Tasca07/img/captura12.png)
+![**Captura 12 – Monitoratge del rendiment amb iostat**](/Monitorització%20servidors%20Linux/Tasca07/img/captura12.png)
 
 ---
 
@@ -198,7 +198,7 @@ journalctl
 
 **Captura 13 – Registres generals del sistema**
 
-![**Captura 13 – Registres generals del sistema**](/Tasca07/Tasca07/img/captura13.png)
+![**Captura 13 – Registres generals del sistema**](/Monitorització%20servidors%20Linux/Tasca07/img/captura13.png)
 
 ### Logs del servei SSH
 
@@ -210,7 +210,7 @@ journalctl -u ssh
 
 **Captura 14 – Registres del servei SSH**
 
-![**Captura 14 – Registres del servei SSH**](/Tasca07/Tasca07/img/captura14.png)
+![**Captura 14 – Registres del servei SSH**](/Monitorització%20servidors%20Linux/Tasca07/img/captura14.png)
 
 ### Logs en temps real
 
@@ -222,7 +222,7 @@ journalctl -f
 
 **Captura 15 – Seguiment dels logs en temps real**
 
-![**Captura 15 – Seguiment dels logs en temps real**](/Tasca07/Tasca07/img/captura15.png)
+![**Captura 15 – Seguiment dels logs en temps real**](/Monitorització%20servidors%20Linux/Tasca07/img/captura15.png)
 
 ### Filtratge de logs per errors
 
@@ -234,7 +234,7 @@ journalctl -p err
 
 **Captura 16 – Registres d'errors del sistema**
 
-![**Captura 16 – Registres d'errors del sistema**](/Tasca07/Tasca07/img/captura16.png)
+![**Captura 16 – Registres d'errors del sistema**](/Monitorització%20servidors%20Linux/Tasca07/img/captura16.png)
 
 ## 3.2. Consulta de logs des del gestor web
 
@@ -250,11 +250,11 @@ Ens dona **192.168.56.101** i accedint amb
 
 **Captura 17 – Logs del sistema des de Cockpit**
 
-![**Captura 17 – Logs del sistema des de Cockpit**](/Tasca07/Tasca07/img/captura17.png)
+![**Captura 17 – Logs del sistema des de Cockpit**](/Monitorització%20servidors%20Linux/Tasca07/img/captura17.png)
 
 **Captura 18 – Registres d'autenticació d'usuaris**
 
-![**Captura 18 – Registres d'autenticació d'usuaris**](/Tasca07/Tasca07/img/captura18.png)
+![**Captura 18 – Registres d'autenticació d'usuaris**](/Monitorització%20servidors%20Linux/Tasca07/img/captura18.png)
 
 ---
 
@@ -270,7 +270,7 @@ sudo crontab -e
 
 **Captura 19 – Edició del crontab**
 
-![**Captura 19 – Edició del crontab**](/Tasca07/Tasca07/img/captura19.png)
+![**Captura 19 – Edició del crontab**](/Monitorització%20servidors%20Linux/Tasca07/img/captura19.png)
 
 ## 4.2. Configuració de la tasca programada
 
@@ -282,7 +282,7 @@ Afegim una tasca perquè el sistema executi les actualitzacions cada dia a les 2
 
 **Captura 20 – Tasca programada al crontab**
 
-![**Captura 20 – Tasca programada al crontab**](/Tasca07/Tasca07/img/captura20.png)
+![**Captura 20 – Tasca programada al crontab**](/Monitorització%20servidors%20Linux/Tasca07/img/captura20.png)
 
 # 6. CONCLUSIONS FINALS
 
