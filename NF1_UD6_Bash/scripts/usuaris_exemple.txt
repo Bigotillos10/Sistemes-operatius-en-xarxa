@@ -1,2 +1,0 @@
-usuari_prova1:ContrasenyaFicticia123
-usuari_prova2:UnaAltraFicticia456
